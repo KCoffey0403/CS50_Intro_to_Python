@@ -30,3 +30,6 @@
 *.exe
 *.out
 *.app
+
+# Stupid apple file
+**/.DS_Store
